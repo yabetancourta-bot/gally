@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js"></script>
+</head>
+<body>
+
+  <div id="image">
+    Hover over an image below to display here.
+  </div>
+
+  <img class="preview"
+       alt="Black puppy looking at the camera"
+       src="https://picsum.photos/id/237/800/600"
+       onmouseover="upDate(this)"
+       onmouseout="unDo()">
+
+  <img class="preview"
+       alt="Pug wrapped in a blanket"
+       src="https://picsum.photos/id/1025/800/600"
+       onmouseover="upDate(this)"
+       onmouseout="unDo()">
+
+  <img class="preview"
+       alt="Forest landscape by a lake"
+       src="https://picsum.photos/id/10/800/600"
+       onmouseover="upDate(this)"
+       onmouseout="unDo()">
+
+</body>
+</html>
